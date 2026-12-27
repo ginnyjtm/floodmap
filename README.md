@@ -59,5 +59,3 @@ Sources are listed in `src/data/thailand2011Flow.ts` and `src/data/floodPlaces.t
 - Leaflet and React Leaflet
 - Map tiles © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
 - River lines from [Natural Earth](https://www.naturalearthdata.com/)
-
-Built with help from Claude for code and research.
