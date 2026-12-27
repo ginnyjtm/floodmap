@@ -1,12 +1,12 @@
 # Flood Map
 
-An interactive map that shows how the 2011 Thailand flood moved from the north down to Bangkok and Nakhon Pathom.
+An interactive map that shows how the flood moved from place to place. 
 
-I woke up at 3 am wondering how the water actually travelled across the country, and I was learning React, so I built this to find out.
+![2011 Thailand flood animation](flood-map.gif)
 
 ## Status
 
-This is a learning project and a work in progress.
+Work in progress.
 
 | Place | Flood history | Animation |
 |---|---|---|
@@ -33,7 +33,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:5173/.
+Then open http://localhost:xxxx/.
 
 ## How accurate is it?
 
@@ -47,10 +47,6 @@ Sources are listed in `src/data/thailand2011Flow.ts` and `src/data/floodPlaces.t
 
 ## Ideas for later
 
-- Add the Ping and Pasak rivers
-- Add a Thai version
-- Show the source for each date on the map
-- Use satellite flood maps instead of estimated water
 - Animate floods in the other places
 
 ## Built with
@@ -59,5 +55,3 @@ Sources are listed in `src/data/thailand2011Flow.ts` and `src/data/floodPlaces.t
 - Leaflet and React Leaflet
 - Map tiles © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
 - River lines from [Natural Earth](https://www.naturalearthdata.com/)
-
-Built with help from Claude for code and research.
